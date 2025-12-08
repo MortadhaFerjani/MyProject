@@ -16,7 +16,7 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     public Employee findEmployeeById(UUID employeeId) {
         return employees.stream()
-                .filter(employee -> employee.getId().equals(employeeId))
+                .filter(e -> e.getId().equals(employeeId))
                 .findFirst()
                 .orElse(null);
     }
